@@ -1,0 +1,19 @@
+{
+  "name": "آبا | نیایش و آرامش",
+  "short_name": "آبا",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e8",
+  "theme_color": "#174d3b",
+  "icons": [
+    {
+      "src": "./aba-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
